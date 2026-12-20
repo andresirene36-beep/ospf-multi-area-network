@@ -17,6 +17,7 @@ The network consists of six routers distributed across three OSPF areas (Area 0,
 - Document configurations and testing results.
 
 ## 3. Network Architecture
+![OSPF Multi-Area Network Topology](topology/ospf-multi-area-topology.png)
 
 The topology consists of six routers:
 
